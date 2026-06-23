@@ -1,0 +1,4 @@
+numpy>=1.24
+
+# optional, to run the tests:
+# pytest>=7.0

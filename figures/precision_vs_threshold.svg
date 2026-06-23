@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="720" height="420" fill="white"/>
+<text x="70" y="26" font-size="17" font-weight="700" fill="#1f2933">Confidence thresholding suppresses false positives</text>
+<line x1="70" y1="364.0" x2="570" y2="364.0" stroke="#e4e7eb"/>
+<text x="60" y="368.0" font-size="12" fill="#7b8794" text-anchor="end">0%</text>
+<line x1="70" y1="285.0" x2="570" y2="285.0" stroke="#e4e7eb"/>
+<text x="60" y="289.0" font-size="12" fill="#7b8794" text-anchor="end">25%</text>
+<line x1="70" y1="206.0" x2="570" y2="206.0" stroke="#e4e7eb"/>
+<text x="60" y="210.0" font-size="12" fill="#7b8794" text-anchor="end">50%</text>
+<line x1="70" y1="127.0" x2="570" y2="127.0" stroke="#e4e7eb"/>
+<text x="60" y="131.0" font-size="12" fill="#7b8794" text-anchor="end">75%</text>
+<line x1="70" y1="48.0" x2="570" y2="48.0" stroke="#e4e7eb"/>
+<text x="60" y="52.0" font-size="12" fill="#7b8794" text-anchor="end">100%</text>
+<text x="70.0" y="386" font-size="12" fill="#7b8794" text-anchor="middle">0</text>
+<text x="170.0" y="386" font-size="12" fill="#7b8794" text-anchor="middle">0.2</text>
+<text x="270.0" y="386" font-size="12" fill="#7b8794" text-anchor="middle">0.4</text>
+<text x="370.0" y="386" font-size="12" fill="#7b8794" text-anchor="middle">0.6</text>
+<text x="470.0" y="386" font-size="12" fill="#7b8794" text-anchor="middle">0.8</text>
+<text x="570.0" y="386" font-size="12" fill="#7b8794" text-anchor="middle">1</text>
+<line x1="70" y1="364" x2="570" y2="364" stroke="#1f2933"/>
+<line x1="70" y1="48" x2="70" y2="364" stroke="#1f2933"/>
+<text x="320" y="406" font-size="13" fill="#1f2933" text-anchor="middle">confidence threshold</text>
+<text transform="translate(20,206) rotate(-90)" font-size="13" fill="#1f2933" text-anchor="middle">rate</text>
+<polyline points="70.0,191.6 95.0,191.6 120.0,191.6 145.0,191.6 170.0,191.6 195.0,191.6 220.0,48.0 245.0,48.0 270.0,48.0 295.0,48.0 320.0,48.0 345.0,48.0 370.0,48.0 395.0,48.0 420.0,48.0 445.0,48.0 470.0,48.0 495.0,48.0 520.0,48.0 545.0,48.0 570.0,48.0" fill="none" stroke="#2f9e44" stroke-width="2.5"/>
+<polyline points="70.0,364.0 95.0,364.0 120.0,364.0 145.0,364.0 170.0,364.0 195.0,364.0 220.0,299.5 245.0,299.5 270.0,299.5 295.0,299.5 320.0,299.5 345.0,299.5 370.0,299.5 395.0,299.5 420.0,299.5 445.0,299.5 470.0,222.1 495.0,222.1 520.0,222.1 545.0,222.1 570.0,222.1" fill="none" stroke="#f08c00" stroke-width="2.5"/>
+<line x1="220.0" y1="48" x2="220.0" y2="364" stroke="#1c7ed6" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="226.0" y="64" font-size="12" fill="#1c7ed6">optimized t=0.30</text>
+<rect x="586" y="45" width="12" height="12" rx="2" fill="#2f9e44"/>
+<text x="604" y="55" font-size="12" fill="#1f2933">cobble precision</text>
+<rect x="586" y="67" width="12" height="12" rx="2" fill="#f08c00"/>
+<text x="604" y="77" font-size="12" fill="#1f2933">→ Unknown rate</text>
+<rect x="586" y="89" width="12" height="12" rx="2" fill="#1c7ed6"/>
+<text x="604" y="99" font-size="12" fill="#1f2933">chosen threshold</text>
+</svg>
