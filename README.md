@@ -19,12 +19,12 @@ Confidence thresholding lifts **`cobble_boulder` precision from 55% → 100%** b
 false positives to *Unknown* (optimized threshold **0.30**), at the cost of flagging ~20% of patches as
 *Unknown* for review — the precision/recall trade the PWS asks us to tune per class for coarse-grained rivers.
 
-![Precision and Unknown-rate vs confidence threshold](figures/precision_vs_threshold.svg)
+![Precision and Unknown-rate vs confidence threshold](figures/precision_vs_threshold.png)
 
 The mechanism: confident, correct patches sit *above* the threshold and are kept; low-confidence calls (which
 are disproportionately wrong) fall *below* it and become `Unknown` instead of false positives.
 
-![Per-patch confidence with the chosen threshold](figures/confidence_scatter.svg)
+![Per-patch confidence with the chosen threshold](figures/confidence_scatter.png)
 
 ## How it maps to PWS §6.1 (Task 1)
 | PWS requirement | Implementation |
